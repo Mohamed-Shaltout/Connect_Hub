@@ -111,8 +111,8 @@ Connect-Hub/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/dandyidk/Connect-Hub.git
-cd Connect-Hub
+git clone https://github.com/Mohamed-Shaltout/Connect_Hub.git
+cd Connect_Hub
 ```
 
 ### Option A: Compile with Maven (Recommended)
@@ -140,7 +140,7 @@ java -cp "build;lib/json-20210307.jar;lib/json-simple-1.1.jar" Main
 ### Option C: Open in NetBeans
 
 1. Open NetBeans IDE
-2. `File` → `Open Project` → Select the `Connect-Hub` folder
+2. `File` → `Open Project` → Select the `Connect_Hub` folder
 3. Right-click the project → `Properties` → `Libraries` → Add the JARs from `lib/`
 4. Click **Run** ▶️
 
